@@ -1,0 +1,22 @@
+# .NET
+bin/
+obj/
+*.user
+*.suo
+*.db
+*.db-shm
+*.db-wal
+
+# Node
+node_modules/
+dist/
+*.log
+
+# IDE
+.vs/
+.idea/
+
+# Uploads
+appshop-admin/uploads/
+appshop-client/uploads/
+src/AppShop.Api/wwwroot/uploads/

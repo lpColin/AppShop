@@ -1,0 +1,35 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(npm install:*)",
+      "Bash(npm run:*)",
+      "Bash(pkill -f \"dotnet run\")",
+      "Bash(pkill -f \"vite\")",
+      "Bash(dotnet run:*)",
+      "Bash(curl -s http://localhost:5107/api/Merchants/1)",
+      "Bash(netstat -ano)",
+      "Bash(taskkill //F //PID 22984)",
+      "Bash(taskkill //F //PID 13220)",
+      "Bash(nohup npm:*)",
+      "Read(//tmp/**)",
+      "Bash(taskkill //F //PID 16540)",
+      "Bash(curl -s -X POST http://localhost:5107/api/Categories -H 'Content-Type: application/json' -d '{\"merchantId\":1,\"name\":\"果汁饮品\",\"sortOrder\":3,\"isEnabled\":true}')",
+      "Bash(curl -s -X POST http://localhost:5107/api/Categories -H 'Content-Type: application/json' -d '{\"merchantId\":1,\"name\":\"干果零食\",\"sortOrder\":4,\"isEnabled\":true}')",
+      "Bash(taskkill //F //PID 18712)",
+      "Bash(curl -s -X POST http://localhost:5107/api/Categories -H \"Content-Type: application/json\" -d '{\"merchantId\":1,\"name\":\"果汁饮品\",\"sortOrder\":3,\"isEnabled\":true}')",
+      "Bash(curl -s -X POST http://localhost:5107/api/Categories -H \"Content-Type: application/json\" -d '{\"merchantId\":1,\"name\":\"Juice\",\"sortOrder\":3,\"isEnabled\":true}')",
+      "Bash(curl -s -X POST http://localhost:5107/api/Categories -H \"Content-Type: application/json; charset=utf-8\" -d '{\"merchantId\":1,\"name\":\"果汁\",\"sortOrder\":4,\"isEnabled\":true}')",
+      "Bash(curl -s -X DELETE http://localhost:5107/api/Orders/5 -w \"%{http_code}\")",
+      "Bash(curl -s \"http://localhost:5107/api/Orders?merchantId=1\")",
+      "Bash(curl -s -X POST http://localhost:5107/api/Uploads -F \"file=@/tmp/test.jpg\")",
+      "Bash(curl -s -o /dev/null -w \"%{http_code}\" http://localhost:5107/uploads/9b68afcc-93b3-454e-aa41-c6405f9d51cf.jpg)",
+      "Bash(curl -s -X POST http://localhost:5107/api/Uploads -F \"file=@/tmp/test.png\")",
+      "Bash(curl -s -X PUT http://localhost:5107/api/Merchants/1 -H \"Content-Type: application/json\" -d '{\"name\":\"饮料批发店\",\"description\":\"专注饮料匹配，货好价优\",\"avatar\":\"/uploads/fc59bd3f-34d7-4900-a902-3287f1a2ec26.png\",\"backgroundImage\":\"/uploads/fc59bd3f-34d7-4900-a902-3287f1a2ec26.png\",\"phone\":\"138-0011-2233\",\"address\":\"苏州大学102寝室\",\"businessHours\":\"08:00 - 22:00\",\"notice\":\"满100可减5元\",\"isOpen\":true,\"enableSelfPickup\":true,\"enableDelivery\":true,\"deliveryFee\":5,\"freeDeliveryThreshold\":29,\"deliveryNote\":\"满29元免配送费\",\"selfPickupNote\":\"支持到店自提\"}')",
+      "Bash(ls -la e:/code/appshop/src/AppShop.Api/*.db*)"
+    ],
+    "additionalDirectories": [
+      "\\tmp"
+    ],
+    "autoApprove": true
+  }
+}

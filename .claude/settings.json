@@ -1,0 +1,25 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(curl -s http://localhost:5173)",
+      "Bash(curl -s -X POST http://localhost:5107/api/Cart -H 'Content-Type: application/json' -d '{\"merchantId\":1,\"productId\":1,\"quantity\":2}')",
+      "Bash(curl -s -X POST http://localhost:5107/api/Orders -H 'Content-Type: application/json' -d '{:*)",
+      "Bash(curl -s -X POST http://localhost:5107/api/Orders -H 'Content-Type: application/json' -d '{\"merchantId\":1,\"deliveryType\":1,\"addressId\":1}')",
+      "Bash(curl -s -X POST http://localhost:5107/api/Orders -H 'Content-Type: application/json' -d '{\"merchantId\":1,\"deliveryType\":1,\"addressId\":1,\"remark\":\"测试备注\"}')",
+      "Bash(taskkill //F //PID 19900)",
+      "Bash(curl -s -X POST http://localhost:5107/api/Orders -H 'Content-Type: application/json' -d '{\"merchantId\":1,\"deliveryType\":1,\"addressId\":1,\"remark\":\"测试\"}')",
+      "Bash(curl -s -X POST http://localhost:5107/api/Orders -H 'Content-Type: application/json' -d '{\"merchantId\":1,\"deliveryType\":1,\"addressId\":1,\"remark\":\"\"}')",
+      "Bash(curl -s -X POST http://localhost:5107/api/Cart -H 'Content-Type: application/json' -d '{\"merchantId\":1,\"productId\":3,\"quantity\":1}')",
+      "Bash(curl -s -X POST http://localhost:5107/api/Orders -H 'Content-Type: application/json' -d '{\"merchantId\":1,\"deliveryType\":1,\"addressId\":1,\"remark\":\"请尽快发货\"}')",
+      "Bash(curl -s -X PUT http://localhost:5107/api/Orders/5/pay)",
+      "Bash(curl -s http://localhost:5107/api/Orders?merchantId=1)",
+      "Bash(curl -s -X PUT http://localhost:5107/api/Orders/5/accept)",
+      "Bash(curl -s -X PUT http://localhost:5107/api/Orders/5/complete)",
+      "Bash(curl -s http://localhost:5107/api/Categories?merchantId=1)",
+      "Bash(curl -s \"http://localhost:5107/api/Categories?merchantId=1\")",
+      "Bash(curl -s \"http://localhost:5107/api/Categories?merchantId=1&includeDisabled=true\")",
+      "Bash(sqlite3 /e/code/appshop/src/AppShop.Api/appshop.db \"SELECT * FROM Categories;\")"
+    ],
+    "autoApprove": true
+  }
+}
